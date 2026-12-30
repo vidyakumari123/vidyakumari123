@@ -1,3 +1,9 @@
+<!-- =========================================================== -->
+<!--  VIDYA KUMARI — BESPOKE GITHUB PROFILE README               -->
+<!--  100% Reliable! Custom SVGs hosted on your own GitHub CDN   -->
+<!--  Paste into: github.com/vidyakumari123/vidyakumari123       -->
+<!-- =========================================================== -->
+
 <div align="center">
 
 <a href="https://vidya-kumari-portfolio.onrender.com/">
@@ -38,12 +44,11 @@ I'm **Vidya Kumari**, a **Software Development Engineer** at **Grithika Labs Ind
 
 ---
 
-### 📊 Key Impact Numbers
+### 📊 Engineering Impact
 
-| 🚀 Organic Traffic | 🧪 E2E Coverage | 🧩 UI Modules | 🛡️ Abuse Blocked | 🏢 SAP Sync | 🤖 AI Speed |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| **`+35%`** | **`+40%`** | **`15+`** | **`~99%`** | **`5,000+`** | **`~70%`** |
-| Core Web Vitals & SSR | Playwright Suites | Reusable Hooks | Clerk + Arcjet | Supplier Records | Faster Feedback |
+<div align="center">
+  <img src="https://raw.githubusercontent.com/vidyakumari123/PORTFOLIO/main/assets/profile-impact.svg" width="100%" alt="Engineering Impact Highlights" />
+</div>
 
 ---
 
@@ -98,12 +103,12 @@ I'm **Vidya Kumari**, a **Software Development Engineer** at **Grithika Labs Ind
 
 ---
 
-### 📈 GitHub Activity
+### 📈 GitHub Stats & Activity
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=vidyakumari123&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=10b981&text_color=e2e8f0" alt="Vidya Kumari GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vidyakumari123&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ec4899&text_color=e2e8f0" alt="Top Languages" />
+<img width="49%" src="https://raw.githubusercontent.com/vidyakumari123/PORTFOLIO/main/assets/profile-stats.svg" alt="Vidya Kumari GitHub Stats" />
+<img width="49%" src="https://raw.githubusercontent.com/vidyakumari123/PORTFOLIO/main/assets/profile-langs.svg" alt="Vidya Kumari Top Languages" />
 
 <br/><br/>
 
@@ -111,7 +116,7 @@ I'm **Vidya Kumari**, a **Software Development Engineer** at **Grithika Labs Ind
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vidyakumari123&theme=react-dark&bg_color=0d1117&color=22d3ee&line=10b981&point=ec4899&area=true&hide_border=true" width="96%" alt="Contribution Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vidyakumari123&theme=react-dark&bg_color=0d1117&color=22d3ee&line=10b981&point=ec4899&area=true&hide_border=true" width="98%" alt="Contribution Graph" />
 
 </div>
 
